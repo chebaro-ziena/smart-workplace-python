@@ -1,3 +1,13 @@
-venv/
-__pycache__/
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
 .env
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# OS
+.DS_Store
+Thumbs.db
